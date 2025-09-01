@@ -10,5 +10,6 @@ Folders:
 - best-practices/ – Clean semantic structure and layout samples
 - images/ – Sample layouts
 
-Clone repo:
-git clone https://github.com/your-username/semantic-html-examples.git
+git clone: 
+https://github.com/zubeirtawfiq-254/semantic-html-examples.git
+
